@@ -1,5 +1,0 @@
-<resources>
-    <string name="app_name">كورة التصوير</string>
-    <string name="notification_channel_overlay">الكورة العايمة</string>
-    <string name="notification_channel_capture">التقاط الشاشة وتسجيل الفيديو</string>
-</resources>
